@@ -40,7 +40,7 @@ Requisitos: JDK 8 o superior (`java` y `javac` en el PATH).
 
 ```bash
 cd Sistema_ERP_TallerCafe
-javac -encoding windows-1252 -d bin src/*.java
+javac -encoding UTF-8 -d bin src/*.java
 java -cp bin Main
 ```
 
